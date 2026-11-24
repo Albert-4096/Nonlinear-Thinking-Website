@@ -255,7 +255,7 @@
         <h2>Why "being more creative" usually doesn't stick</h2>
         <p class="lead">Most creativity advice is about mood: change your route, play ambient music, think outside the box. It feels good, but the effects are small and don't carry over to technical work. In technical fields, the creative-looking solution almost always comes from someone who knows a lot of patterns and recognizes that one of them applies somewhere unexpected.</p>
         <div class="callout">
-            <p><strong>The honest summary of the research:</strong> generic creativity training produces a modest effect (around 0.3 standard deviations once publication bias is corrected). The bigger and more reliable gains come from <em>domain knowledge you can recombine</em>, <em>practising on real problems before reading the answer</em>, <em>generating many ideas alone before judging them</em>, and <em>stepping away from a problem at the right moment</em>. This guide is built around those four.</p>
+            <p><strong>The honest summary of the research:</strong> generic creativity training produces a modest effect (around 0.3 standard deviations once publication bias is corrected). One habit has a much larger effect: <em>generating many ideas alone before judging them</em> (people working alone produce far more ideas than groups talking out loud). Three more habits have smaller but real evidence, each in its own kind of task: <em>domain knowledge you can recombine</em>, <em>practising on real problems before reading the answer</em>, and <em>stepping away from a problem at the right moment</em>. This guide is built around those four.</p>
         </div>
     </section>
 
@@ -354,7 +354,7 @@
                     </div>
                     <div class="step">
                         <h3>Incubate</h3><span class="time">10&ndash;20 min (or one night)</span>
-                        <p>Go for a walk without your phone, or do the dishes. Keep it low-effort, because a demanding activity cancels the benefit. If the problem is really hard, sleep on it.</p>
+                        <p>Go for a walk without your phone, or do the dishes. Keep it low-effort: an easy activity works at least as well as a hard one, and often better. If the problem is really hard, sleep on it.</p>
                     </div>
                     <div class="step">
                         <h3>Converge</h3><span class="time">10 min</span>
@@ -412,7 +412,7 @@
                     <tr>
                         <td><strong>Generate ideas alone, then share</strong></td>
                         <td><span class="pill good">Strong</span></td>
-                        <td>People working separately ("nominal groups") produce close to twice as many ideas as groups brainstorming out loud. Most of the loss comes from waiting your turn to speak. The finding has been replicated many times.</td>
+                        <td>People working separately ("nominal groups") produce close to twice as many ideas as groups brainstorming out loud. A meta-analysis of the early studies found a large effect (d &asymp; 1.4 for the number of ideas). Most of the loss comes from waiting your turn to speak, and it grows with group size.</td>
                         <td>Brainwriting in teams and hackathons.</td>
                     </tr>
                     <tr>
@@ -424,49 +424,49 @@
                     <tr>
                         <td><strong>Attempt before instruction</strong></td>
                         <td><span class="pill good">Moderate&ndash;strong</span></td>
-                        <td>A meta-analysis of 53 studies found that struggling with a problem first and getting instruction afterwards beats instruction-first for conceptual learning (STEM).</td>
+                        <td>A meta-analysis of 53 studies found that struggling with a problem first and getting instruction afterwards beats instruction-first (g &asymp; 0.36), mostly in student studies of learning concepts. It did not help young children (grades 2&ndash;5). Using it for CTFs and bug hunting is our extrapolation.</td>
                         <td>Try the CTF or bug before reading the write-up.</td>
                     </tr>
                     <tr>
                         <td><strong>Incubation breaks</strong></td>
                         <td><span class="pill good">Moderate</span></td>
-                        <td>A meta-analysis of 117 studies found a reliable but small-to-medium effect (d &asymp; 0.29), larger for divergent tasks and after a longer stretch of preparation. An easy activity during the break works better than a hard one or none.</td>
+                        <td>A meta-analysis of 117 studies found a reliable but small-to-medium effect (d &asymp; 0.29), larger for divergent tasks and after a longer stretch of preparation. An easy activity during the break works at least as well as resting and better than a hard task, but the difference between them was clear only for word-based insight problems.</td>
                         <td>Work hard first, then take a walk or do chores.</td>
                     </tr>
                     <tr>
                         <td><strong>Sleep</strong></td>
                         <td><span class="pill good">Moderate</span></td>
-                        <td>After sleep, more than twice as many participants discovered a hidden shortcut in a task (59% vs. roughly 23% of those who stayed awake).</td>
+                        <td>After sleep, more than twice as many participants discovered a hidden shortcut in a task (59% vs. roughly 23% of those who stayed awake). One task only, and a 2018 study with other insight tasks found no sleep effect.</td>
                         <td>Load the problem in the evening and look at it again in the morning.</td>
                     </tr>
                     <tr>
                         <td><strong>Walking</strong></td>
                         <td><span class="pill mid">Moderate</span></td>
-                        <td>People generated about 60% more alternative-use ideas while walking than while sitting, and the effect carried over briefly afterwards. It helped divergent thinking only, not convergent or insight tasks.</td>
-                        <td>Walk during the generating phase, then sit down to decide.</td>
+                        <td>People generated about 60% more alternative-use ideas while walking than while sitting, and the effect carried over briefly afterwards. It helped divergent thinking only. On a convergent test (finding the one word that links three others), people did slightly worse while walking. Insight tasks were not tested.</td>
+                        <td>Walk while you generate ideas, then sit down to choose.</td>
                     </tr>
                     <tr>
                         <td><strong>Moderate constraints</strong></td>
                         <td><span class="pill mid">Moderate</span></td>
-                        <td>A cross-disciplinary review finds an inverted U: too few constraints leave you without direction, and too many cause fixation.</td>
+                        <td>A cross-disciplinary review proposes an inverted U: too few constraints leave you without direction, and too many cause fixation. This is the authors' model, not a pooled measurement.</td>
                         <td>Use "add a constraint" when you face a blank page.</td>
                     </tr>
                     <tr>
                         <td><strong>Generic creativity training</strong></td>
                         <td><span class="pill mid">Modest</span></td>
-                        <td>About 0.5 standard deviations as published, but only about 0.3 after correcting for strong publication bias. Many of the studies have methodological weaknesses.</td>
-                        <td>Practise in your own domain rather than with abstract exercises.</td>
+                        <td>About 0.5 standard deviations across 169 studies, but only about 0.3 after correcting for strong publication bias (one method gives even less). Many of the studies have methodological weaknesses.</td>
+                        <td>Practise on your own real problems. Research on training transfer shows that skills rarely carry over from abstract drills.</td>
                     </tr>
                     <tr>
                         <td><strong>Coffee-shop noise (~70 dB)</strong></td>
                         <td><span class="pill weak">Limited</span></td>
-                        <td>Comes from a single consumer-research paper with five experiments: 70 dB beat 50 dB and 85 dB on creative tasks. Treat it as interesting rather than settled.</td>
+                        <td>Comes from a single consumer-research paper with five experiments: 70 dB beat 50 dB, and 85 dB hurt. Treat it as interesting rather than settled.</td>
                         <td>Use it if you like it, but don't count on it.</td>
                     </tr>
                     <tr>
                         <td><strong>Changing your commute route</strong></td>
                         <td><span class="pill weak">No direct evidence</span></td>
-                        <td>Novelty is pleasant, but no study links it to better technical problem-solving.</td>
+                        <td>Novelty is pleasant, but we found no study that links it to better technical problem-solving.</td>
                         <td>Optional. It isn't a real lever.</td>
                     </tr>
                 </tbody>
@@ -589,13 +589,15 @@
         <h3>Sources</h3>
         <ol>
             <li>Diehl, M. &amp; Stroebe, W. (1987). Productivity loss in brainstorming groups. <em>J. Personality &amp; Social Psychology</em>. <a href="https://en.wikipedia.org/wiki/Production_blocking">Overview</a></li>
+            <li>Mullen, B., Johnson, C. &amp; Salas, E. (1991). Productivity loss in brainstorming groups: a meta-analytic integration. <em>Basic and Applied Social Psychology</em> 12(1). <a href="https://www.tandfonline.com/doi/abs/10.1207/s15324834basp1201_1">Link</a></li>
             <li>Gick, M. L. &amp; Holyoak, K. J. (1983). Schema induction and analogical transfer. <em>Cognitive Psychology</em> 15(1). <a href="https://deepblue.lib.umich.edu/items/196ea13e-fb69-4a74-a6f9-864c81aed465">Link</a></li>
             <li>Sinha, T. &amp; Kapur, M. (2021). When problem solving followed by instruction works: evidence for productive failure. <em>Review of Educational Research</em>. <a href="https://www.weforum.org/stories/2021/09/students-who-productively-fail-learn-more/">Summary</a></li>
             <li>Sio, U. N. &amp; Ormerod, T. C. (2009). Does incubation enhance problem solving? A meta-analytic review. <em>Psychological Bulletin</em>. <a href="https://pubmed.ncbi.nlm.nih.gov/19210055/">PubMed</a></li>
             <li>Wagner, U. et al. (2004). Sleep inspires insight. <em>Nature</em> 427. <a href="https://walkerlab.berkeley.edu/reprints/Stickgold%20&amp;%20Walker%20TICS_2004.pdf">Discussion</a></li>
+            <li>Sch&ouml;nauer, M. et al. (2018). Sleep does not promote solving classical insight problems and magic tricks. <em>Frontiers in Human Neuroscience</em>. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5834438/">Link</a></li>
             <li>Oppezzo, M. &amp; Schwartz, D. (2014). Give your ideas some legs. <em>J. Exp. Psych.: Learning, Memory &amp; Cognition</em>. <a href="https://news.stanford.edu/stories/2014/04/walking-vs-sitting-042414">Stanford summary</a></li>
             <li>Acar, O. A., Tarakci, M. &amp; van Knippenberg, D. (2019). Creativity and innovation under constraints. <em>Journal of Management</em>. <a href="https://openaccess.city.ac.uk/id/eprint/20459/">Link</a></li>
-            <li>The impact of creativity training on creative performance: a meta-analytic review of 5 decades (2024). <em>Psychological Bulletin</em> 150(5). <a href="https://eprints.whiterose.ac.uk/id/eprint/209749/">Link</a></li>
+            <li>Sio, U. N. &amp; Lortie-Forgues, H. (2024). The impact of creativity training on creative performance: a meta-analytic review of 5 decades. <em>Psychological Bulletin</em> 150(5). <a href="https://eprints.whiterose.ac.uk/id/eprint/209749/">Link</a></li>
             <li>Mehta, R., Zhu, R. &amp; Cheema, A. (2012). Is noise always bad? <em>Journal of Consumer Research</em> 39(4). <a href="https://academic.oup.com/jcr/article/39/4/784/1795620">Link</a></li>
         </ol>
         <p style="margin-top:24px">&copy; 2026 Albert's Nonlinear Thinking Guide.</p>
